@@ -14,16 +14,16 @@
 [![Main Hub — sivochka.com](https://img.shields.io/badge/Website-sivochka.com-78CDC4?style=for-the-badge&logo=googlechrome&logoColor=black)](https://sivochka.com/)
 [![1-on-1 Mentoring](https://img.shields.io/badge/1--on--1_Mentoring-Tutoring-C77DFF?style=for-the-badge&logo=bookstack&logoColor=white)](https://sivochka.com/tutoring/)
 [![Wrist & Pocket Studio](https://img.shields.io/badge/Studio-wristandpocket.dev-0EA5E9?style=for-the-badge&logo=wearos&logoColor=white)](https://wristandpocket.dev/)
-[![YouTube @proVR_ua](https://img.shields.io/badge/YouTube-@proVR__ua-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@proVR_ua)
-[![Telegram @proVR_ua](https://img.shields.io/badge/Telegram-@proVR__ua-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/proVR_ua)
+[![Telegram channel @sivochka_ua](https://img.shields.io/badge/Telegram-@sivochka__ua-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sivochka_ua)
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihor-sivochka/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/201598908030386176)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Figarist/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/figarist.xom/)
-[![Threads](https://img.shields.io/badge/Threads-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@figarist.xom)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/ihor.sivochka)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ihor.sivochka/)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@ihor.sivochka)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white)](https://figarist.itch.io/)
 [![Steam](https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white)](https://steamcommunity.com/id/figaristo/)
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/user/lxw74ycexoku13aass8t92lp9)
 
@@ -35,7 +35,7 @@
 - 🧭 **Free tools by audience:** [For Teachers](https://sivochka.com/education/) · [For Developers](https://sivochka.com/developers/)
 - 🎓 **1-on-1 Online Mentoring (Scratch, Minecraft, Python, Unity/C#, Informatics):** [sivochka.com/tutoring/](https://sivochka.com/tutoring/) · [Українською](https://sivochka.com/uk/tutoring/)
 - ⌚ **Indie Game Studio (Wear OS):** [wristandpocket.dev](https://wristandpocket.dev/) · [@wristandpocket](https://github.com/wristandpocket)
-- 📺 **Video & Community:** [YouTube @proVR_ua](https://www.youtube.com/@proVR_ua) · [Telegram @proVR_ua](https://t.me/proVR_ua)
+- 📣 **Telegram channel (code, games, lessons · in Ukrainian):** [t.me/sivochka_ua](https://t.me/sivochka_ua)
 
 ---
 
@@ -196,7 +196,7 @@ const figarist = {
   ### 𝙸𝚏 𝚢𝚘𝚞 𝚎𝚗𝚓𝚘𝚢 𝚖𝚢 𝚘𝚙𝚎𝚗-𝚜𝚘𝚞𝚛𝚌𝚎 𝙴𝚍𝚃𝚎𝚌𝚑 𝚝𝚘𝚘𝚕𝚜 & 𝚐𝚊𝚖𝚎𝚜, 𝚌𝚘𝚗𝚜𝚒𝚍𝚎𝚛 𝚜𝚞𝚙𝚙𝚘𝚛𝚝𝚒𝚗𝚐! ☕
 
   [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/figarist)
-  [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/figarist)
+  [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/figarist)
   [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/figarist)
 
 </div>
